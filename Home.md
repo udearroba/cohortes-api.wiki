@@ -1,4 +1,6 @@
-Cohortes es un proyecto basado en Node.js que utiliza Loopback 4 como framework para exponer una API que sirve los datos de una base de datos MySQL.
+**Cohortes** es un proyecto basado en Node.js que utiliza Loopback 4 como framework para exponer una API que sirve los datos de una base de datos MySQL.
+
+***
 
 Instalar Node y npm
 
