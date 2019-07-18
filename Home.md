@@ -2,12 +2,12 @@
 
 ***
 
-Instalar Node y npm
+**Instalar Node y npm**
 
 Se gestiona los repositorios de la página Node oficial
 
 $ sudo apt-get install curl software-properties-common
-</br>
+**
 $ curl -sL https://deb.nodesource.com/setup_12.x | sudo bash -
 
 Luego se realiza la instalación
