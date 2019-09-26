@@ -25,6 +25,15 @@ $ node -v
 $ npm -v
 
 ***
+Para importar la base de datos utilice el script sql para crear la estructutura DDL ubicado en el directorio /doc/ en el archivo cohortes.sql
+
+https://github.com/udearroba/cohortes-api/blob/master/doc/cohortes.sql
+
+Para crear el formulario de curadurias importe el script sql ubicado en el directorio /doc/ en el archivo volcado_cohortes.sql
+
+https://github.com/udearroba/cohortes-api/blob/master/doc/volcado_cohortes.sql
+
+***
 Creación de carpetas para clonar proyecto de Github
 
 $ sudo mkdir /var/www/html/site.loopback.udea.edu.co/
@@ -35,7 +44,7 @@ $ sudo mkdir /var/www/html/site.loopback.udea.edu.co/
 
 $ cd /var/www/html/site.loopback.udea.edu.co/
 
-$ git clone https://github.com/ealejandro101/cohortes.git
+https://github.com/udearroba/cohortes-api.git
 
 $ npm run build # hace las construcciones necesarias al proyecto
 
