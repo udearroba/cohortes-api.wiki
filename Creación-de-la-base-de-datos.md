@@ -1,1 +1,1 @@
-Se debe crear una BD con los scripts de creación de la BD que estan en el directorio db
+Se debe crear una BD con los scripts de creación de la BD que estan en el directorio doc
